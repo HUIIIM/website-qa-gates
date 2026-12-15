@@ -56,7 +56,7 @@ jobs:
 
   dna:
     # vendored DNA 不能悄悄偏离上游（STANDARDS UI-2）
-    uses: HUIIIM/.github/.github/workflows/dna-drift.yml@5fd41e363f9b1502a9f4d44d2077a0614398b341 # dna-v4.1.2
+    uses: HUIIIM/.github/.github/workflows/dna-drift.yml@cca029f0048b2f4ab40506d81240179205f3b422 # dna-v4.1.2
     with:
       ref: dna-v4.1.2
       vendored: demo/www/dna.css
