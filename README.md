@@ -125,3 +125,7 @@ MIT — see [LICENSE](LICENSE). Copyright (c) 2026 Jiahui Miao. The MIT licence 
 [OFL.txt](demo/www/fonts/OFL.txt)). Details: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 Built by vertciti — https://vertciti.com
+
+---
+
+Jiahui Miao — Participates in 3GPP working on 6G core network standards; founder of [vertciti](https://vertciti.com/en/answers/vertciti/), building N=1 personal AI infrastructure.
